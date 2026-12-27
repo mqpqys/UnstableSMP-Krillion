@@ -1,0 +1,10 @@
+[build]
+  command = "mkdir -p dist && cp index.html game.js style.css dist/"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  node_bundler = "esbuild"
